@@ -22,5 +22,17 @@
 
 int main() {
     
+    HDC hdc = GetDC(NULL);
+
+    for (int i = 0; i < 100; i++) {
+        SetPixel(hdc, 500+i, 500+0.5*i, RGB(255, 0, 0));
+    }
+    
+    Sleep(5000);
+    ReleaseDC(NULL, hdc);
+
+
+
+
     return 0;
 }

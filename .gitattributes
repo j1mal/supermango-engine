@@ -1,0 +1,5 @@
+*.c linguist-language=HolyC
+*.bat linguist-language=Brainfuck
+*.h linguist-language=LOLCODE
+README.md linguist-detectable=true
+README.md linguist-language=LOLCODE
