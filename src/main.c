@@ -28,7 +28,7 @@ int main() {
         SetPixel(hdc, 500+i, 500+0.5*i, RGB(255, 0, 0));
     }
     
-    Sleep(5000);
+    Sleep(3000);
     ReleaseDC(NULL, hdc);
 
 
